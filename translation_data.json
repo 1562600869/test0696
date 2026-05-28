@@ -1,0 +1,68 @@
+{
+  "projects": {
+    "P0001": {
+      "id": "P0001",
+      "name": "法律合同翻译",
+      "client": "某律所",
+      "lang_pair": "EN-ZH",
+      "deadline": "2024-04-30",
+      "created_at": "2026-05-28"
+    },
+    "P0002": {
+      "id": "P0002",
+      "name": "紧急文档翻译",
+      "client": "某公司",
+      "lang_pair": "ZH-JA",
+      "deadline": "2026-05-30",
+      "created_at": "2026-05-28"
+    },
+    "P0003": {
+      "id": "P0003",
+      "name": "测试零词数项目",
+      "client": "测试",
+      "lang_pair": "EN-ZH",
+      "deadline": "2026-06-01",
+      "created_at": "2026-05-28"
+    }
+  },
+  "files": {
+    "F0001": {
+      "id": "F0001",
+      "project_id": "P0001",
+      "filename": "contract_01.docx",
+      "words": 2500,
+      "translator": "小王",
+      "status": "翻译中",
+      "created_at": "2026-05-28"
+    },
+    "F0002": {
+      "id": "F0002",
+      "project_id": "P0001",
+      "filename": "contract_02.docx",
+      "words": 1500,
+      "translator": "小李",
+      "status": "审核完成",
+      "created_at": "2026-05-28"
+    },
+    "F0003": {
+      "id": "F0003",
+      "project_id": "P0002",
+      "filename": "urgent_01.docx",
+      "words": 3000,
+      "translator": "小张",
+      "status": "待翻译",
+      "created_at": "2026-05-28"
+    },
+    "F0004": {
+      "id": "F0004",
+      "project_id": "P0003",
+      "filename": "test.docx",
+      "words": 0,
+      "translator": "测试",
+      "status": "待翻译",
+      "created_at": "2026-05-28"
+    }
+  },
+  "next_project_id": 4,
+  "next_file_id": 5
+}
